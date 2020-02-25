@@ -8,7 +8,10 @@
 * Jos henkilö uudelleenaloittaa tutkintoaan, niin uudelleenaloittaessa asetetaan `uudelleenaloittaja` kenttään arvo `true`. Kun tutkinto on jo uudelleenaloitettu asetetaan `uudelleenaloittaja`-kenttään arvo `false`.
 * Koulu antaa jokaiselle kokelaalleen kokelasnumeron tutkintokertaa varten. Kokelasnumerot ovat numeroita 1:stä 999:n. Koulu ei voi vaihtaa kokelaan kokelasnumeroa sen antamisen jälkeen.
 * `äidinkielenKoe` on kokelaan valitseman pakollisen äidinkielen kokeen koodi (esim. `"A"`, `"A5"`, `"O"`, `"Z"`) tai `null` jos kokelas ei tällä tutkintokerralla ilmoittaudu äidinkielen kokeeseen.
-* `pakollisetKokeet` ja `ylimääräisetKokeet` ovat listoja niistä kokeista, joihin kokelas tällä tutkintokerralla osallistuu
+* `pakollisetKokeet` ja `ylimääräisetKokeet` ovat listoja niistä kokeista, joihin kokelas tällä tutkintokerralla osallistuu sekä tieto siitä, minkätyyppiseen kokeeseen kokelas osallistuu. Kokeiden tyypit ovat:
+  * ('regular')
+  * Ääniaineistoltaan rajoitettu koe ('hearing-impaired')
+  * ('assistive-device')
 * Suoritetut kurssit, niiden tasot ja kurssimäärät tulee siirtää jokaisen ilmoittautumisen yhteydessä. Erillistä kurssisiirtoa, jota tehtiin ennen vuotta 2017, ei enää tehdä. Kursseista täytyy siirtää ne, jotka ovat samoja aineita kuin mihin kokelas ilmoittautuu; kaikkien suoritettujen tasojen kurssit täytyy siirtää. Esim. Jos kokelas ilmoittautuu lyhyen matematiikan kokeeseen täytyy siirtää pitkän ja lyhyen matematiiken suoritetut kurssit.
 
 ## Esimerkki:
