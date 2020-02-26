@@ -113,8 +113,8 @@
           "äidinkielenKoe": {
             "type": "object",
             "properties": {
-              "koodi": { "type: "string" },
-              "tyyppi":  { "type: "string" }
+              "koodi": { "type": "string" },
+              "tyyppi":  { "type": "string" }
             }
           },
           "pakollisetKokeet": {
@@ -122,8 +122,8 @@
             "items": {
               "type": "object",
               "properties": {
-                "koodi": { "type: "string" },
-                "tyyppi":  { "type: "string" }
+                "koodi": { "type": "string" },
+                "tyyppi":  { "type": "string" }
               }
             }
           },
@@ -132,8 +132,8 @@
             "items": {
               "type": "object",
               "properties": {
-                "koodi": { "type: "string" },
-                "tyyppi":  { "type: "string" }
+                "koodi": { "type": "string" },
+                "tyyppi":  { "type": "string" }
               }
             }
           },
