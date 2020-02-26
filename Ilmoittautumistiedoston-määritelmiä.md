@@ -36,12 +36,14 @@
       "äidinkielenKoe": null,
       "pakollisetKokeet": [
         {
-          koodi: "EA"
+          "koodi": "EA",
+          "tyyppi": "regular"
         }
       ],
       "ylimääräisetKokeet": [
         {
-          koodi: "SC"
+          "koodi": "SC",
+          "tyyppi": "regular"
         }
       ],
       "suoritetutKurssit": [
@@ -109,18 +111,30 @@
             "type": "integer"
           },
           "äidinkielenKoe": {
-            "type": "string"
+            "type": "object",
+            "properties": {
+              "koodi": "string",
+              "tyyppi": "string"
+            }
           },
           "pakollisetKokeet": {
             "type": "array",
             "items": {
-              "type": "string"
+              "type": "object",
+              "properties": {
+                "koodi": "string",
+                "tyyppi": "string"
+              }
             }
           },
           "ylimääräisetKokeet": {
             "type": "array",
             "items": {
-              "type": "string"
+              "type": "object",
+              "properties": {
+                "koodi": "string",
+                "tyyppi": "string"
+              }
             }
           },
           "suoritetutKurssit": {
