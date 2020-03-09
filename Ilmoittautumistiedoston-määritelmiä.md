@@ -113,8 +113,11 @@
           "äidinkielenKoe": {
             "type": "object",
             "properties": {
-              "koodi": { "type": "string" },
-              "tyyppi":  { "type": "string" }
+               "koodi": { "type": "string" },
+               "tyyppi":  { 
+                 "type": "string",
+                 "enum": ["regular", "assistive-device", "audio-restricted"]
+                }
             }
           },
           "pakollisetKokeet": {
@@ -123,7 +126,10 @@
               "type": "object",
               "properties": {
                 "koodi": { "type": "string" },
-                "tyyppi":  { "type": "string" }
+                "tyyppi":  { 
+                  "type": "string",
+                  "enum": ["regular", "assistive-device", "audio-restricted"]
+                }
               }
             }
           },
@@ -133,7 +139,10 @@
               "type": "object",
               "properties": {
                 "koodi": { "type": "string" },
-                "tyyppi":  { "type": "string" }
+                "tyyppi":  { 
+                  "type": "string",
+                  "enum": ["regular", "assistive-device", "audio-restricted"]
+                }
               }
             }
           },
