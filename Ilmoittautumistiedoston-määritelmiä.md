@@ -9,8 +9,8 @@
 * Oppilaitos antaa jokaiselle kokelaalleen kokelasnumeron tutkintokertaa varten. Kokelasnumerot ovat numeroita 1:stä 999:n. Oppilaitos ei voi vaihtaa kokelaan kokelasnumeroa sen antamisen jälkeen.
 * `äidinkielenKoe` on kokelaan valitseman pakollisen äidinkielen ja kirjallisuuden kokeen tiedot tai `null` jos kokelas ei tällä tutkintokerralla ilmoittaudu äidinkielen ja kirjallisuuden kokeeseen. Kokeen tiedot sisältävät  kokeen koodin (esim. `"A"`, `"A5"`, `"O"`, `"Z"`) sekä tiedon siitä, minkätyyppiseen kokeeseen kokelas osallistuu. Kokeiden tyypit ovat:
   * Tavanomainen koe (`"regular"`)
-  * Ääniaineistoltaan rajoitettu koe (`"audio-restricted"`)
-  * Näkövammaisen apuvälineillä suoritettava koe (`"assistive-device"`)
+  * Ääniaineistoltaan rajoitettu koe (`"audioRestricted"`)
+  * Näkövammaisen apuvälineillä suoritettava koe (`"assistiveDevice"`)
 * `pakollisetKokeet` ja `ylimääräisetKokeet` ovat listoja niistä kokeista, joihin kokelas tällä tutkintokerralla osallistuu sekä tieto siitä, minkätyyppiseen kokeeseen kokelas osallistuu (kts. yllä).
 * Suoritetut kurssit, niiden tasot ja kurssimäärät tulee siirtää jokaisen ilmoittautumisen yhteydessä. Erillistä kurssisiirtoa, jota tehtiin ennen vuotta 2017, ei enää tehdä. Kursseista täytyy siirtää ne, jotka ovat samoja aineita kuin mihin kokelas ilmoittautuu; kaikkien suoritettujen tasojen kurssit täytyy siirtää. Esim. Jos kokelas ilmoittautuu lyhyen matematiikan kokeeseen täytyy siirtää pitkän ja lyhyen matematiiken suoritetut kurssit.
 
@@ -116,7 +116,7 @@
                "koodi": { "type": "string" },
                "tyyppi":  { 
                  "type": "string",
-                 "enum": ["regular", "assistive-device", "audio-restricted"]
+                 "enum": ["regular", "assistiveDevice", "audioRestricted"]
                 }
             }
           },
@@ -128,7 +128,7 @@
                 "koodi": { "type": "string" },
                 "tyyppi":  { 
                   "type": "string",
-                  "enum": ["regular", "assistive-device", "audio-restricted"]
+                  "enum": ["regular", "assistiveDevice", "audioRestricted"]
                 }
               }
             }
@@ -141,7 +141,7 @@
                 "koodi": { "type": "string" },
                 "tyyppi":  { 
                   "type": "string",
-                  "enum": ["regular", "assistive-device", "audio-restricted"]
+                  "enum": ["regular", "assistiveDevice", "audioRestricted"]
                 }
               }
             }
