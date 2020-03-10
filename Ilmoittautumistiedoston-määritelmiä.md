@@ -111,7 +111,7 @@
             "type": "integer"
           },
           "äidinkielenKoe": {
-            "type": "object",
+            "type": ["null", "object"],
             "properties": {
                "koodi": { "type": "string" },
                "tyyppi":  { 
