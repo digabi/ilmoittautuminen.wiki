@@ -65,7 +65,7 @@
 
 ## Schema
 
-Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä esim. [jsonschemavalidator.net](https://www.jsonschemavalidator.net)-palvelua käyttämällä.
+Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä esim. [jsonschemavalidator.net](https://www.jsonschemavalidator.net)-palvelua.
 
 ```json
 {
