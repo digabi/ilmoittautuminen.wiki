@@ -1,4 +1,4 @@
-## Ilmoittautumistiedoston määritelmiä
+## Ilmoittautumistiedoston määritelmiä (Tämä ei vastaa käytössä olevaa, ks. https://github.com/digabi/registry/wiki/Ilmoittautuminen-2018)
 
 * Tutkintokerta on aina muotoa \<vuosi\>\<vuodenaika\>. Vuodeneaika on joko `K` (kevät) tai `S` (syksy), esim. 2015K.
 * Jos kokelaalla ei ole suomalaista henkilötunnusta, `hetu`-kenttään laitetaan syntymäaika. YTL antaa kokelaalle kirjoituksia varten korvikehetun, joka on muotoa \<syntymäaika\>-U\<3 numeroa\>, esim. 010199-U103.
