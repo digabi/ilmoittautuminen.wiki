@@ -117,7 +117,7 @@ Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä e
 
 ```
 {
-  "$schema": "https://www.ylioppilastutkinto.fi/schemas/registration-2018",
+  "$schema": "https://www.ylioppilastutkinto.fi/schemas/registration-2022",
   "type": "object",
   "properties": {
     "tutkintokerta": {
