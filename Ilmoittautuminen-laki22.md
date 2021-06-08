@@ -27,6 +27,12 @@ Kokelaat, jotka ovat aloittaneet ennen 2022 kevättä, ilmoittautuvat vieläkin 
 
 Maksuton koesuoritus on mahdollinen 2021 syksyllä lukion aloittaneille. Jos kokelas kuuluu 2021 syksyllä aloittaneisiin, hänen tulee valita viisi ensimmäistä koetta uusintoineen maksuttomaksi asettamalla `maksuton` tietue arvoon `false`. Kokelaille, jotka ovat aloittaneet ennen 2021 syksyä, kaikki kokeet ovat maksullisia ja kenttä tulee asettaa `true` arvoon.
 
+## Korottajat ja erilliskokeen suorittajat
+
+Korottajat ja erilliskokeen suorittajat voivat ilmoittautua toistaiseksi vielä molemmilla tavoilla, joko `kokeet` listalla tai `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentillä. 
+
+Korottajien ja erilliskokeiden suorittajien ilmoittautuminen suositellaan kuitenkin tehtävän uudella `kokeet` listalla, koska `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kenttien tuki poistuu, kun kokelaat, jotka ovat aloittaneet ennen 2022 kevättä, ovat kaikki valmistuneet tai epäonnistuneet tutkinnossa. Näin ollen järjestelmään ei tarvita tässä vaiheessa enää tehdä muutoksia.
+
 ## Esimerkki
 
 Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suorittamisen 2022 keväällä ja toinen kokelas on aloittanut sen jo aiemmin.
