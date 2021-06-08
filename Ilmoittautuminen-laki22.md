@@ -31,6 +31,7 @@ Maksuton koesuoritus on mahdollinen 2021 syksyllä lukion aloittaneille. Jos kok
 
 Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suorittamisen 2022 keväällä ja toinen kokelas on aloittanut sen jo aiemmin.
 
+```
 {
   "tutkintokerta": "2021S",
   "koulunumero": 1234,
@@ -98,3 +99,4 @@ Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suor
     }
   ]
 }
+```
