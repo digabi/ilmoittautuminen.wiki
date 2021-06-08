@@ -1,19 +1,21 @@
 # Muutokset ilmoittautumistietoihin vuoden 2022 alusta
 
-Vuoden 2022 keväällä tutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. Tämä aiheuttaa muutoksia myös ilmoittautumis-jsoniin. 
+Vuoden 2022 keväällä tutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. Tämä aiheuttaa muutoksia ilmoittautumis-skeemaan. 
+
+Syksyllä 2021 lukion aloittaneilla on mahdollisuus suorittaa ylioppilastutkinto maksuttomasti viiden ensimmäisen kokeen osalta. Tieto tästä tulee myös uuteen ilmoittautumis-skeemaan.
 
 ## Keitä muutos koskee
 
-Muutos koskee kokelaita, jotka aloittavat tutkinnon suorittamisen keväällä 2022. Heiden tulee ilmoittautua tutkintokertaan `kokelaat` listan tietueessa sijaitsevassa `kokeet` listalla. 
+Muutos koskee kokelaita, jotka aloittavat tutkinnon suorittamisen keväällä 2022. Heidän tulee ilmoittautua tutkintokertaan `kokelaat` listan tietueessa sijaitsevassa `kokeet` listalla. 
 
-Kokelaat, jotka ovat aloittaneet ennen kevättä 2022, ilmoittautuvat vieläkin kokelaat listan tietueessa sijaitsevilla `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentillä. 
+Kokelaat, jotka ovat aloittaneet tutkinnon suorittamisen ennen kevättä 2022, ilmoittautuvat `kokelaat` listan tietueessa sijaitsevilla `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentillä. 
 
 `kokelas` listan yhdessä tietueessa saa olla vain joko `kokeet` lista tai `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentät.
 
 [Lue lisää muutoksista](https://www.ylioppilastutkinto.fi/ylioppilastutkinto/k2022-tutkintouudistus)
 
 ## Uusi `kokeet` lista 
-`kokeet` lista sijaitsee ilmoittaumis-jsonin `kokelaat` listan kentissä. `kokeet` listan tietueessa on kaksi kenttää. 
+`kokeet` lista sijaitsee ilmoittaumis-skeeman `kokelaat` listan tietueessa. `kokeet` listan tietueessa on kaksi kenttää. 
 
 * `koodi` kenttään laitetaan koekoodi, johon ilmoittaudutaan. 
 * `maksuton` kenttä sisältää tiedon onko kokelas valinnut kyseisen kokeen maksuttomaksi. 
@@ -29,7 +31,11 @@ Kokelaat, jotka ovat aloittaneet ennen kevättä 2022, ilmoittautuvat vieläkin 
 
 ### Maksuttomuus 
 
-Maksuton koesuoritus on mahdollinen syksyllä 2021 lukion aloittaneille. Jos kokelas kuuluu syksyllä 2021 aloittaneisiin, hänen tulee valita viisi ensimmäistä koetta uusintoineen maksuttomaksi asettamalla `maksuton` tietue arvoon `false`. Kokelaille, jotka ovat aloittaneet ennen syksyä 2021, kaikki kokeet ovat maksullisia ja kenttä tulee asettaa `true` arvoon.
+Maksuton koesuoritus on mahdollinen syksyllä 2021 lukion aloittaneille. Jos kokelas kuuluu syksyllä 2021 lukion aloittaneisiin, hänelle tulee valita viisi ensimmäistä koetta uusintoineen maksuttomaksi asettamalla `maksuton` tietue arvoon `false`. Kokelaille, jotka ovat aloittaneet ennen syksyä 2021, kaikki kokeet ovat maksullisia ja kenttä tulee asettaa `true` arvoon.
+
+Viisi maksutonta koetta voi jakautua useamman tukintokerran yli, niitä ei tarvitse valita ensimmäisenä ilmoittautumiskertana.
+
+Jonkin verran kokelaita on aloittanut lukion ja tutkinnon syksyllä 2021 ja he näin ollen kuuluvat maksuttomuuden piiriin. He ilmoittautuvat vanhalla skeemalla, josta puuttuu `maksuton` kenttä. Tällaisten kokelaiden maksuttomuus hoidetaan jälkikäteen Ylioppilaslautakunnassa yhteistyössä lukioiden kanssa. 
 
 ## Korottajat ja erilliskokeen suorittajat
 
@@ -39,7 +45,7 @@ Korottajien ja erilliskokeiden suorittajien ilmoittautuminen suositellaan kuiten
 
 ## Esimerkki
 
-Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suorittamisen keväällä 2022 ja toinen kokelas on aloittanut sen jo aiemmin.
+Esimerkki ilmoittautumis-json, jossa ensimmäinen kokelas aloittaa tutkinnon suorittamisen keväällä 2022 ja toinen kokelas on aloittanut sen jo aiemmin.
 
 ```
 {
