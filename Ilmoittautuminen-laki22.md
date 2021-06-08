@@ -1,6 +1,8 @@
 # Muutokset ilmoittautumistietoihin vuoden 2022 alusta
 
-Vuoden 2022 keväällä tutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. Ilmoittautumistietoihin tulee vastaavat muutokset. Kokelaat, jotka aloittavat tutkinnon suorittamisen vuoden 2022 keväällä, ilmoittautuu tutkintokertaan "kokelas" kentässä sijaitsevalla "kokeet" kentällä. Kokelaat, jotka ovat aloittaneet ennen vuoden 2022 kevättä, ilmoittautuvat vieläkin "äidinkielenKoe", "pakollisetKokeet" ja "ylimääräisetKokeet" kentillä. 
+Vuoden 2022 keväällä tutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. Ilmoittautumistietoihin tulee vastaavat muutokset. 
+
+Kokelaat, jotka aloittavat tutkinnon suorittamisen vuoden 2022 keväällä, ilmoittautuu tutkintokertaan "kokelas" kentässä sijaitsevalla "kokeet" kentällä. Kokelaat, jotka ovat aloittaneet ennen vuoden 2022 kevättä, ilmoittautuvat vieläkin "äidinkielenKoe", "pakollisetKokeet" ja "ylimääräisetKokeet" kentillä. 
 
 ## Kokeet kenttä 
 "Kokeet" kenttä sijaitsee ilmoittaumistietojen "kokelaat" kentässä. "kokeet" kentässä on kaksi kenttä. 
