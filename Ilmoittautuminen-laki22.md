@@ -33,7 +33,7 @@ Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suor
 
 ```
 {
-  "tutkintokerta": "2021S",
+  "tutkintokerta": "2022K",
   "koulunumero": 1234,
   "kokelaat": [   
   {
