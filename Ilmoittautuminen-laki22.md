@@ -35,7 +35,7 @@ Maksuton koesuoritus on mahdollinen syksyllä 2021 lukion aloittaneille. Jos kok
 
 Viisi maksutonta koetta voi jakautua useamman tukintokerran yli, niitä ei tarvitse valita ensimmäisenä ilmoittautumiskertana.
 
-Jonkin verran kokelaita on aloittanut lukion ja tutkinnon syksyllä 2021 ja he näin ollen kuuluvat maksuttomuuden piiriin. He ilmoittautuvat vanhalla skeemalla, josta puuttuu `maksuton` kenttä. Tällaisten kokelaiden maksuttomuus hoidetaan jälkikäteen Ylioppilaslautakunnassa yhteistyössä lukioiden kanssa. 
+Jonkin verran kokelaita on aloittanut lukion ja tutkinnon syksyllä 2021 ja he näin ollen kuuluvat maksuttomuuden piiriin. He ilmoittautuvat vanhalla skeemalla, josta puuttuu `maksuton` kenttä. Tällaisten kokelaiden maksuttomuus hoidetaan jälkikäteen Ylioppilastutkintolautakunnassa yhteistyössä lukioiden kanssa. 
 
 ## Korottajat ja erilliskokeen suorittajat
 
