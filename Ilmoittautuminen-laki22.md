@@ -60,7 +60,7 @@ Esimerkki ilmoittautumis-json jossa ensimmäinen kokelas aloittaa tutkinnon suor
       "kokelasnumero": 1,
       "kokeet": [
         { "koodi": "EA", "maksuton": false },
-        { "koodi": "SC", maksuton: false }
+        { "koodi": "SC", "maksuton": false }
       ],
       "suoritetutKurssit": [
         {
