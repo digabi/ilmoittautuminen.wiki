@@ -4,7 +4,8 @@ Lainsäädännön muutokset aiheuttavat muutoksia ylioppilastutkinnon ilmoittaut
 
 Muutokset lyhyesti:
 1. Keväällä 2022 (tai sen jälkeen) ylioppilastutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. 
-1. Syksyllä 2021 (tai sen jälkeen) lukion aloittaneilla on mahdollisuus suorittaa ylioppilastutkinto maksuttomasti viiden ensimmäisen kokeen osalta (ei vaikuta syksyn 2021 ilmoittautumistietoihin).
+2. Syksyllä 2021 (tai sen jälkeen) lukion aloittaneilla on mahdollisuus suorittaa ylioppilastutkinto maksuttomasti viiden ensimmäisen kokeen osalta (ei vaikuta syksyn 2021 ilmoittautumistietoihin).
+3. suoritetutKurssit kenttä poistuu käytöstä mutta skeema sallii sen käytön
 
 ## Keitä muutos koskee
 
@@ -44,6 +45,10 @@ Niiden harvalukuisten kokelaiden kohdalla, jotka ovat maksuttomuuden piirissä j
 Korottaja-täydentäjät (eli kokelaat, jotka suorittavat kokeita ylioppilastutkinnon valmistumisen jälkeen) ja erilliskokeen suorittajat voivat ilmoittautua toistaiseksi vielä molemmilla tavoilla, joko `kokeet` listalla tai `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentillä. 
 
 Korottaja-täydentäjät ja erilliskokeiden suorittajien ilmoittautuminen suositellaan kuitenkin tehtävän uudella `kokeet` listalla, koska `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kenttien tuki poistuu, kun kokelaat, jotka ovat aloittaneet ennen kevättä 2022, ovat kaikki valmistuneet tai epäonnistuneet tutkinnossa. Näin ollen järjestelmään ei tarvita tässä vaiheessa enää tehdä muutoksia.
+
+## suoritetutKurssit
+
+suoritetutKurssit kenttä poistuu käytöstä. Järjestelmä sallii sen mukanaolon ilmoittautumistiedoissa taaksepäin yhteensopivuuden vuoksi mutta sitä ei käytetä mihinkään YTL:n päässä. 
 
 ## Esimerkki
 
