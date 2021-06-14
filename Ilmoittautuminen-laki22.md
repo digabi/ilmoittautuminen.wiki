@@ -1,6 +1,6 @@
 # Muutokset ilmoittautumistietoihin kevään 2022 tutkinnosta lähtien
 
-Lainsäädännön muutokset aiheuttavat muutoksia ylioppilastutkinnon ilmoittautumistietoihin keväälle 2022. Lukiot voivat tuoda kevään 2022 ilmoittautumistietonsa Ylioppilastutkintolautakunnalle (YTL) 2.12.2021 alkaen. Tällöin tietojen pitää noudattaa muutettua ilmoittautumis-skeemaa:
+Lainsäädännön muutokset aiheuttavat muutoksia ylioppilastutkinnon ilmoittautumistietoihin keväälle 2022. Lukiot voivat tuoda kevään 2022 ilmoittautumistietonsa Ylioppilastutkintolautakunnalle (YTL) 2.12.2021 alkaen. Tällöin tietojen pitää noudattaa muutettua ilmoittautumisskeemaa:
 
 Muutokset lyhyesti:
 1. Keväällä 2022 (tai sen jälkeen) ylioppilastutkinnon aloittavat kokelaat eivät enää valitse pakollisia ja ylimääräisiä kokeita. 
@@ -17,7 +17,7 @@ Kokelaat, jotka ovat aloittaneet tutkinnon suorittamisen ennen kevättä 2022, i
 [Lue lisää muutoksista](https://www.ylioppilastutkinto.fi/ylioppilastutkinto/k2022-tutkintouudistus)
 
 ## Uusi `kokeet` lista 
-`kokeet` lista sijaitsee ilmoittaumis-skeeman `kokelaat` listan tietueessa. `kokeet` listan tietueessa on kaksi kenttää. 
+`kokeet` lista sijaitsee ilmoittaumisskeeman `kokelaat` listan tietueessa. `kokeet` listan tietueessa on kaksi kenttää. 
 
 * `koodi` kenttään laitetaan sen kokeen koekoodi, johon kokelas ilmoittautuu. 
 * `maksuton` kenttä sisältää tiedon onko kokelas valinnut kyseisen kokeen maksuttomaksi. 
@@ -70,18 +70,6 @@ Esimerkki ilmoittautumis-json, jossa ensimmäinen kokelas aloittaa tutkinnon suo
         { "koodi": "EA", "maksuton": false },
         { "koodi": "SC", "maksuton": false }
       ],
-      "suoritetutKurssit": [
-        {
-          "aine": "E",
-          "oppimäärä": "A",
-          "kursseja": 9
-        },
-        {
-          "aine": "GE",
-          "oppimäärä": "Z",
-          "kursseja": 2
-        }
-      ]
     },
     {
       "hetu": "020202A0202",
@@ -101,18 +89,6 @@ Esimerkki ilmoittautumis-json, jossa ensimmäinen kokelas aloittaa tutkinnon suo
       ],
       "ylimääräisetKokeet": [
         "SC"
-      ],
-      "suoritetutKurssit": [
-        {
-          "aine": "E",
-          "oppimäärä": "A",
-          "kursseja": 9
-        },
-        {
-          "aine": "GE",
-          "oppimäärä": "Z",
-          "kursseja": 2
-        }
       ]
     }
   ]
@@ -229,8 +205,7 @@ Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä e
               "tutkintotyyppi",
               "uudelleenaloittaja",
               "kokelasnumero",
-              "kokeet",
-              "suoritetutKurssit"
+              "kokeet"
             ]
           },
           {
@@ -326,8 +301,7 @@ Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä e
               "kokelasnumero",
               "äidinkielenKoe",
               "pakollisetKokeet",
-              "ylimääräisetKokeet",
-              "suoritetutKurssit"
+              "ylimääräisetKokeet"
             ]
           }
         ]
