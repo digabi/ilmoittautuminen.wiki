@@ -48,7 +48,7 @@ Korottaja-täydentäjät ja erilliskokeiden suorittajien ilmoittautuminen suosit
 
 ## suoritetutKurssit
 
-suoritetutKurssit kenttä poistuu käytöstä. Järjestelmä sallii sen mukanaolon ilmoittautumistiedoissa taaksepäin yhteensopivuuden vuoksi mutta sitä ei käytetä mihinkään YTL:n päässä. 
+Syksyllä 2021 lukion aloittvat eivät enää suorita kursseja, vaan moduleita ja opintojaksoja, joten `suoritetutKurssit` kenttä poistuu käytöstä. Järjestelmä sallii sen mukanaolon ilmoittautumistiedoissa taaksepäin yhteensopivuuden vuoksi, mutta sitä ei käytetä mihinkään YTL:n päässä. 
 
 ## Esimerkki
 
