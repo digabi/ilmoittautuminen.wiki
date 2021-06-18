@@ -14,7 +14,7 @@
   * Ääniaineistoltaan rajoitettu koe (`"audioRestricted"`)
   * Näkövammaisen apuvälineillä suoritettava koe (`"assistiveDevice"`)
 * `pakollisetKokeet` ja `ylimääräisetKokeet` ovat listoja niistä kokeista, joihin kokelas tällä tutkintokerralla osallistuu sekä tieto siitä, minkätyyppiseen kokeeseen kokelas osallistuu (kts. yllä).
-* Suoritetut kurssit, niiden tasot ja kurssimäärät tulee siirtää jokaisen ilmoittautumisen yhteydessä. Erillistä kurssisiirtoa, jota tehtiin ennen vuotta 2017, ei enää tehdä. Kursseista täytyy siirtää ne, jotka ovat samoja aineita kuin mihin kokelas ilmoittautuu; kaikkien suoritettujen tasojen kurssit täytyy siirtää. Esim. Jos kokelas ilmoittautuu lyhyen matematiikan kokeeseen täytyy siirtää pitkän ja lyhyen matematiiken suoritetut kurssit.
+* Suoritetut kurssit, niiden tasot ja kurssimäärät tulee siirtää jokaisen ilmoittautumisen yhteydessä. Erillistä kurssisiirtoa, jota tehtiin ennen vuotta 2017, ei enää tehdä. Kursseista täytyy siirtää ne, jotka ovat samoja aineita kuin mihin kokelas ilmoittautuu; kaikkien suoritettujen tasojen kurssit täytyy siirtää. Esim. Jos kokelas ilmoittautuu lyhyen matematiikan kokeeseen täytyy siirtää pitkän ja lyhyen matematiiken suoritetut kurssit. **Kentän käyttö on päättynyt.**
 
 ## Esimerkki:
 
