@@ -1,6 +1,6 @@
 # Ylioppilastutkinnon kokeet
 
-Kokeiden nimet [csv-tiedostona](https://github.com/digabi/ilmoittautuminen/koekoodit_ja_nimet.csv)
+Kokeiden nimet [csv-tiedostona](https://github.com/digabi/ilmoittautuminen/blob/master/koekoodit_ja_nimet.csv)
 
 Kokeista käytetään seuraavia koodeja:
 
