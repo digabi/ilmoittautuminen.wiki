@@ -23,7 +23,7 @@ Muutokset lyhyesti:
 2. Syksyllä 2021 (tai sen jälkeen) lukion aloittaneilla on mahdollisuus suorittaa ylioppilastutkinto maksuttomasti viiden ensimmäisen kokeen osalta (ei vaikuta syksyn 2021 ilmoittautumistietoihin).
 3. suoritetutKurssit kenttä poistuu käytöstä mutta skeema sallii sen käytön
 
-## Keitä muutos koskee
+### Keitä muutos koskee
 
 Muutos koskee kokelaita, jotka aloittavat tutkinnon suorittamisen keväällä 2022 tai sen jälkeen. Heidän ilmoittautumistietojaan tulee ilmoittaa tutkintokertaan `kokelaat` listan tietueessa sijaitsevalla `kokeet` listalla. 
 
@@ -33,13 +33,13 @@ Kokelaat, jotka ovat aloittaneet tutkinnon suorittamisen ennen kevättä 2022, i
 
 [Lue lisää muutoksista](https://www.ylioppilastutkinto.fi/ylioppilastutkinto/k2022-tutkintouudistus)
 
-## Uusi `kokeet` lista 
+### Uusi `kokeet` lista 
 `kokeet` lista sijaitsee ilmoittaumisskeeman `kokelaat` listan tietueessa. `kokeet` listan tietueessa on kaksi kenttää. 
 
 * `koodi` kenttään laitetaan sen kokeen koekoodi, johon kokelas ilmoittautuu. 
 * `maksuton` kenttä sisältää tiedon onko kokelas valinnut kyseisen kokeen maksuttomaksi. 
 
-### Esimerkki
+#### Esimerkki
 
 ```
  "kokeet": [
@@ -56,13 +56,13 @@ Viisi maksutonta koetta voi jakautua useamman tukintokerran yli. Jos kokelas on 
 
 Niiden harvalukuisten kokelaiden kohdalla, jotka ovat maksuttomuuden piirissä ja aloittavat tutkinnon syksyllä 2021, YTL hoitaa maksuihin liittyvät asiat erikseen yhdessä lukion kanssa. Nämä kokelaat ilmoittautuvat vanhalla skeemalla, josta puuttuu `maksuton` kenttä. 
 
-## Korottaja-täydentäjät ja erilliskokeen suorittajat
+### Korottaja-täydentäjät ja erilliskokeen suorittajat
 
 Korottaja-täydentäjät (eli kokelaat, jotka suorittavat kokeita ylioppilastutkinnon valmistumisen jälkeen) ja erilliskokeen suorittajat voivat ilmoittautua toistaiseksi vielä molemmilla tavoilla, joko `kokeet` listalla tai `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kentillä. 
 
 Korottaja-täydentäjät ja erilliskokeiden suorittajien ilmoittautuminen suositellaan kuitenkin tehtävän uudella `kokeet` listalla, koska `äidinkielenKoe`, `pakollisetKokeet` ja `ylimääräisetKokeet` kenttien tuki poistuu, kun kokelaat, jotka ovat aloittaneet ennen kevättä 2022, ovat kaikki valmistuneet tai epäonnistuneet tutkinnossa. Näin ollen järjestelmään ei tarvita tässä vaiheessa enää tehdä muutoksia.
 
-## suoritetutKurssit
+### suoritetutKurssit
 
 Syksyllä 2021 lukion aloittvat eivät enää suorita kursseja, vaan moduleita ja opintojaksoja, joten `suoritetutKurssit` kenttä poistuu käytöstä. Järjestelmä sallii sen mukanaolon ilmoittautumistiedoissa taaksepäin yhteensopivuuden vuoksi, mutta sitä ei käytetä mihinkään YTL:n päässä. 
 
