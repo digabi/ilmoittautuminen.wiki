@@ -1,4 +1,20 @@
-# Muutokset ilmoittautumistietoihin kevään 2022 tutkinnosta lähtien
+# Ilmoittautumistiedot
+
+Lukio tallentaa ilmoittautumistiedot JSON-muodossa [tutkintopalvelussa](https://koe.ylioppilastutkinto.fi). Ilmoittautumistiedoston määrittely:
+
+* Tutkintokerta on aina muotoa \<vuosi\>\<vuodenaika\>. Vuodeneaika on joko `K` (kevät) tai `S` (syksy), esim. 2015K.
+* Jos kokelaalla ei ole suomalaista henkilötunnusta, `hetu`-kenttään laitetaan syntymäaika. YTL antaa kokelaalle kirjoituksia varten korvikehetun, joka on muotoa \<syntymäaika\>-U\<3 numeroa\>, esim. 010199-U103.
+* Jos kokelaalla ei ole suomalaista hetua ja hän on jo osallistunut johonkin ylioppilaskokeeseen, niin hänen tulee käyttää YTL:ltä aiemmin saatua korvikehetua. Jos korvikehetu ei ole tiedossa, sitä voi kysyä YTL:ltä.
+* Mikäli kokelaan tiedot löytyvät Väestötietojärjestelmästä ylikirjoitetaan kenttien `etunimet` ja `sukunimi` arvot.
+* Oppijanumero on OPH:n antama oppijanumero, jonka muoto on 1.2.246.562.24.[0-9]{11}. Jos kokelaalla ei ole oppijanumeroa niin kentän arvo on null.
+* Koulutustyypiksi valitaan kokelaan koulutustausta tai tuntematon jos se ei ole tiedossa. Ylioppilastutkintoa suorittavalla kokelaalla täytyy kuitenkin aina olla tunnettu koulutus määriteltynä.
+* Jos henkilö uudelleenaloittaa tutkintoaan, niin uudelleenaloittaessa asetetaan `uudelleenaloittaja` kenttään arvo `true`. Kun tutkinto on jo uudelleenaloitettu asetetaan `uudelleenaloittaja`-kenttään arvo `false`.
+* Oppilaitos antaa jokaiselle kokelaalleen kokelasnumeron tutkintokertaa varten. Kokelasnumerot ovat numeroita 1:stä 999:n. Oppilaitos ei voi vaihtaa kokelaan kokelasnumeroa sen antamisen jälkeen.
+* `äidinkielenKoe` on kokelaan valitseman pakollisen äidinkielen ja kirjallisuuden kokeen tiedot tai `null` jos kokelas ei tällä tutkintokerralla ilmoittaudu äidinkielen ja kirjallisuuden kokeeseen. Kokeen tiedot sisältävät  kokeen koodin (esim. `"A"`, `"A5"`, `"O"`, `"Z"`) sekä tiedon siitä, minkätyyppiseen kokeeseen kokelas osallistuu. 
+* `pakollisetKokeet` ja `ylimääräisetKokeet` ovat listoja niistä kokeista, joihin kokelas tällä tutkintokerralla osallistuu sekä tieto siitä, minkätyyppiseen kokeeseen kokelas osallistuu (kts. yllä).
+* Suoritetut kurssit, niiden tasot ja kurssimäärät tulee siirtää jokaisen ilmoittautumisen yhteydessä. Erillistä kurssisiirtoa, jota tehtiin ennen vuotta 2017, ei enää tehdä. Kursseista täytyy siirtää ne, jotka ovat samoja aineita kuin mihin kokelas ilmoittautuu; kaikkien suoritettujen tasojen kurssit täytyy siirtää. Esim. Jos kokelas ilmoittautuu lyhyen matematiikan kokeeseen täytyy siirtää pitkän ja lyhyen matematiiken suoritetut kurssit. **Kentän käyttö on päättynyt.**
+
+## Muutokset ilmoittautumistietoihin kevään 2022 tutkinnosta lähtien
 
 Lainsäädännön muutokset aiheuttavat muutoksia ylioppilastutkinnon ilmoittautumistietoihin keväälle 2022. Lukiot voivat tuoda kevään 2022 ilmoittautumistietonsa Ylioppilastutkintolautakunnalle (YTL) 2.12.2021 alkaen. Tällöin tietojen pitää noudattaa muutettua ilmoittautumisskeemaa:
 
