@@ -1,0 +1,1 @@
+https://ilmo.ylioppilastutkinto.fi/ -palvelun API-kuvaus löytyy osoitteesta https://ilmo.ylioppilastutkinto.fi/v1/api-docs/
