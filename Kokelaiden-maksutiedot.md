@@ -7,6 +7,6 @@ Esimerkkitiedosto:
 
 ```
 "nimi";"hetu";"hinta"
-"Teppo Testinen";"080289-3800";"70"
-"Anna Testinen";"011072-262R";"0"
+"Teppo Testinen";"080289-3800";70
+"Anna Testinen";"011072-262R";0
 ```
