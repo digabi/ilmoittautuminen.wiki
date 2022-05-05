@@ -1,4 +1,4 @@
-Kun lukioille luovutetaan tutkinnon tulokset voi lukio ladata tutkintopalvelusta csv-tiedosto `koulu_nro`\_koekohtaisetpisteet_poangperprov\_`tutkintokerta`.csv, joissa on seuravat sarakkeet.
+Kun lukioille luovutetaan tutkinnon tulokset voi lukio ladata tutkintopalvelusta csv-tiedosto `koulu_nro`\_koekohtaisetpisteet_poangperprov\_`tutkintokerta`.csv, jossa on seuravat sarakkeet.
 
 * `koulu_nro`: YTL:n hyödyntämä lukion nelinumeroinen tunniste	
 * `kokelaslaji`: arvo `-` (käytöstä poistunut tieto)
