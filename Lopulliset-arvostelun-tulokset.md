@@ -7,5 +7,5 @@ Kun lukioille luovutetaan tutkinnon tulokset voi lukio ladata tutkintopalvelusta
 * `koe`: ks. [Ylioppilastutkinnon kokeet](https://github.com/digabi/ilmoittautuminen/wiki/Ylioppilastutkinnon-kokeet)
 * `tutkintokerta`: tutkintokerta on muotoa \<vuosi\>\<vuodenaika\>. Vuodeneaika on joko K (kevät) tai S (syksy), esim. 2015K.
 * `tehtavapisteet`: pilkulla eroteltu lista tehtäväkohtaisista pisteistä
-* `yhteispisteet`: kokeesta saadut lopulliset pisteet, kun tehtäväkohtaiset pisteet on laskettu yhteen, vähennetty mahdolliset liian moneen tehtävään vastaamisen aiheuttamat pistevähennukset sekä lisätty mahdolliset hyvityspsteet 
+* `yhteispisteet`: kokeesta saadut lopulliset pisteet, kun tehtäväkohtaiset pisteet on laskettu yhteen, vähennetty mahdolliset liian moneen tehtävään vastaamisen aiheuttamat pistevähennykset sekä lisätty mahdolliset hyvityspisteet 
 * `arvosana`: [valtioneuvoston asetus ylioppilastutkinnosta (612/2019) 6 §](https://www.finlex.fi/fi/laki/ajantasa/2019/20190612#P6) mukainen arvosana muutettuna kirjaimeksi: L (laudatur), E (eximia cum laude approbatur), M (magna cum laude approbatur), C (cum laude approbatur), B (lubenter approbatur), A (approbatur) ja I (improbatur). Ennen kevättä 2022 aloitetuissa tutkinnoissa I on jaoteltu kompensaatiokategorioihin I+, I, I-, I=. 
