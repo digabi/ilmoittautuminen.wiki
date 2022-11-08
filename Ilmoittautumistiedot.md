@@ -90,7 +90,7 @@ Esimerkki ilmoittautumis-json, jossa ensimmäinen kokelas aloittaa tutkinnon suo
       "kokeet": [
         { "koodi": "EA", "maksuton": false },
         { "koodi": "SC", "maksuton": false }
-      ],
+      ]
     },
     {
       "hetu": "020202A0202",
