@@ -24,9 +24,9 @@ Kokeista käytetään seuraavia koodeja:
 
 `TE` Terveystieto
 
-`UE` Uskonto, evankelis-luterilainen
+`UE` Evankelis-luterilainen uskonto
 
-`UO` Uskonto, ortodoksinen
+`UO` Ortodoksinen uskonto
 
 `YH` Yhteiskuntaoppi
 
@@ -76,7 +76,7 @@ Kokeista käytetään seuraavia koodeja:
 
 `L1` Latina, lyhyt oppimäärä
 
-`L7` Latina, laajempi oppimäärä
+`L7` Latina, laajempi lyhyt oppimäärä
 
 `PA` Espanja, pitkä oppimäärä
 
