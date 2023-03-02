@@ -48,9 +48,9 @@ Kokeista käytetään seuraavia koodeja:
 
 `Z` Äidinkieli ja kirjallisuus, pohjoissaame
 
-`A5` Suomi toisena kielenä ja kirjallisuus
+`A5` Äidinkieli ja kirjallisuus, suomi toisena kielenä
 
-`O5` Ruotsi toisena kielenä ja kirjallisuus
+`O5` Äidinkieli ja kirjallisuus, ruotsi toisena kielenä
 
 ## Toinen kotimainen kieli
 
