@@ -24,7 +24,7 @@ Kokeista käytetään seuraavia koodeja:
 
 `TE` Terveystieto
 
-`UE` Evankelis-luterilainen uskonto
+`UE` Evankelisluterilainen uskonto
 
 `UO` Ortodoksinen uskonto
 
