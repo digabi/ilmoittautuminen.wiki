@@ -1,7 +1,7 @@
 Kokelaiden maksutiedot saadaan tutkintopalvelusta ilmoittautumisen jälkeen.
 Maksutiedot voi ladata CSV muodossa.
 
-CSV tiedosto sisältää kokelaan nimen, hetun ja tutkintokohtaisen hinnan kyseiselle kokelaalle. CSV tiedostossa käytetään puolipilkkua erottimena.
+CSV tiedosto sisältää kokelaan nimen, hetun ja tutkintokohtaisen hinnan kyseiselle kokelaalle. CSV tiedostossa käytetään puolipistettä erottimena.
 
 Esimerkkitiedosto:
 
