@@ -120,11 +120,11 @@ Kokeista käytetään seuraavia koodeja:
 
 `R` Reaalikoe
 
-`RO` Reaalikoe (ortodoksisen uskonnon kysymykset)
+`RO` Reaalikoe
 
-`RR` Reaalikoe (evankelis-luterilaisen uskonnon kysymykset)
+`RR` Reaalikoe
 
-`RY` Reaalikoe (elämänkatsomustiedon kysymykset)
+`RY` Reaalikoe
 
 `S9` Helsingin Saksalaisen koulun saksan kielen koe
 
