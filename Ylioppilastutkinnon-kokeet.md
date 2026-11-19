@@ -76,8 +76,6 @@ Kokeista käytetään seuraavia koodeja:
 
 `L1` Latina, lyhyt oppimäärä
 
-`L7` Latina, laajempi lyhyt oppimäärä
-
 `PA` Espanja, pitkä oppimäärä
 
 `PC` Espanja, lyhyt oppimäärä
@@ -97,3 +95,67 @@ Kokeista käytetään seuraavia koodeja:
 `VA` Venäjä, pitkä oppimäärä
 
 `VC` Venäjä, lyhyt oppimäärä
+
+## Nykyisestä poikkeavat koodit
+
+`L7` Latina, laajempi lyhyt oppimäärä
+
+`KC` Kreikka, lyhyt oppimäärä
+
+`J` Englanninkielinen kypsyyskoe
+
+`HB` Unkari, keskipitkä oppimäärä
+
+`HA` Unkari, pitkä oppimäärä
+
+`EB` Englanti, keskipitkä oppimäärä
+
+`FB` Ranska, keskipitkä oppimäärä
+
+`GA` Portugali, pitkä oppimäärä
+
+`GB` Portugali, keskipitkä oppimäärä
+
+`SB` Saksa, keskipitkä oppimäärä
+
+`R` Reaalikoe
+
+`RO` Reaalikoe (ortodoksisen uskonnon kysymykset)
+
+`RR` Reaalikoe (evankelis-luterilaisen uskonnon kysymykset)
+
+`RY` Reaalikoe (elämänkatsomustiedon kysymykset)
+
+`S9` Helsingin Saksalaisen koulun saksan kielen koe
+
+`E1` Englanti, pitkä oppimäärä
+
+`E2` Englanti, keskipitkä oppimäärä
+
+`F1` Ranska, pitkä oppimäärä
+
+`F2` Ranska, keskipitkä oppimäärä
+
+`G1` Portugali, pitkä oppimäärä
+
+`G2` Portugali, keskipitkä oppimäärä
+
+`H1` Unkari, pitkä oppimäärä
+
+`H2` Unkari, keskipitkä oppimäärä
+
+`P1` Espanja, pitkä oppimäärä
+
+`P2` Espanja, keskipitkä oppimäärä
+
+`S1` Saksa, pitkä oppimäärä
+
+`S2` Saksa, keskipitkä oppimäärä
+
+`T1` Italia, pitkä oppimäärä
+
+`T2` Italia, keskipitkä oppimäärä
+
+`V1` Venäjä, pitkä oppimäärä
+
+`V2` Venäjä, keskipitkä oppimäärä
