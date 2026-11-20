@@ -142,7 +142,10 @@ Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä e
                 "type": "string"
               },
               "oppijanumero": {
-                "type": "string"
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "etunimet": {
                 "type": "array",
@@ -236,7 +239,10 @@ Ilmoittautumistiedot voi validoida alla olevaa skeemaa vastaan käyttämällä e
                 "type": "string"
               },
               "oppijanumero": {
-                "type": "string"
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "etunimet": {
                 "type": "array",
